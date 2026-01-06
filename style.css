@@ -1,0 +1,64 @@
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont;
+  }
+  
+  .nav-item {
+    display: block;
+    padding: 12px 16px;
+    font-size: 18px;
+    color: black;
+    text-decoration: none;
+    border-radius: 30px;
+  }
+  
+  .nav-item:hover {
+    background-color: #e8f5fd;
+  }
+  
+  .nav-item.active {
+    font-weight: bold;
+  }
+  
+  .btn-post {
+    background-color: #1d9bf0;
+    color: white;
+  }
+  
+  .btn-post:hover {
+    background-color: #1a8cd8;
+  }
+  
+  .profile-pill:hover {
+    background-color: #f0f0f0;
+    border-radius: 30px;
+    cursor: pointer;
+  }
+  
+  .tab {
+    cursor: pointer;
+  }
+  
+  .active-tab {
+    border-bottom: 4px solid #1d9bf0;
+  }
+  
+  .post-hover:hover {
+    background-color: #f7f9f9;
+  }
+  
+  .smaller {
+    font-size: 12px;
+  }
+  
+  .search-box {
+    position: relative;
+  }
+  
+  .search-box i {
+    position: absolute;
+    top: 50%;
+    left: 15px;
+    bottom: 40%;
+    transform: translateY(-50%);
+    color: gray;
+  }
